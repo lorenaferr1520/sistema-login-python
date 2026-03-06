@@ -4,11 +4,6 @@ sistema de login em evolução
 
 <img width="352" height="379" alt="image" src="https://github.com/user-attachments/assets/f2766a2c-d8e0-4743-8268-caf9393f9563" />
 
-
-Criar um **README.md** profissional é o que diferencia um "estudante que faz exercícios" de um **"Desenvolvedor em Ciência da Computação"**. No GitHub, o README é a sua vitrine para recrutadores de Help Desk e TI.
-
-Aqui está um modelo estruturado para o seu projeto, já focado no seu perfil e nos seus estudos de **Maturidade Tecnológica**:
-
 ---
 
 # 🛡️ Sistema de Autenticação em Python
