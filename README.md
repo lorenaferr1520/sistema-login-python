@@ -47,7 +47,3 @@ python nome_do_seu_arquivo.py
 
 ---
 
-
-
-
-**O que achou dessa estrutura?** Ela deixa o seu projeto com uma cara muito mais séria para quem for te contratar para Suporte ou Desenvolvimento! Se quiser, posso te ensinar como subir isso para o seu GitHub amanhã depois da sua prova da AEB.
